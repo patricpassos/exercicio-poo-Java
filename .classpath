@@ -82,8 +82,9 @@
 	<classpathentry kind="src" path="03-vetores-agregacao-01"/>
 	<classpathentry kind="src" path="03-vetores-ordencao-02"/>
 	<classpathentry kind="src" path="03-vetores-agracacao-03"/>
-	<classpathentry kind="src" path="03-vetores-classe-dominio-04"/>
+	<classpathentry kind="src" path="03-vetores-classe-dominio-mais-velho-04"/>
 	<classpathentry kind="src" path="03-vetores-soma-05"/>
 	<classpathentry kind="src" path="03-vetores-varredura-arrays-06"/>
+	<classpathentry kind="src" path="03-vetores-alturas-07"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
