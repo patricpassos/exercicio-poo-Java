@@ -86,5 +86,6 @@
 	<classpathentry kind="src" path="03-vetores-soma-05"/>
 	<classpathentry kind="src" path="03-vetores-varredura-arrays-06"/>
 	<classpathentry kind="src" path="03-vetores-alturas-07"/>
+	<classpathentry kind="src" path="03-vetores-maior-posicao-08"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
