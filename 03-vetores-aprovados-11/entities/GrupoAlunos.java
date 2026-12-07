@@ -2,6 +2,7 @@ package entities;
 
 public class GrupoAlunos {
 
+	private static final double MEDIA_APROVACAO = 6.0;
 	private final Aluno[] alunos;
 
 	public GrupoAlunos(Aluno[] alunos) {
@@ -12,7 +13,7 @@ public class GrupoAlunos {
 		String[] vetAprovados = new String[qtdAlunosAprovados()];
 		int indice = 0;
 		for (Aluno aluno : alunos) {
-			if (aluno.mediaNotas() > 6.0) {
+			if (aluno.mediaDasNotas() > MEDIA_APROVACAO) {
 				vetAprovados[indice++] = aluno.getNome();
 			}
 		}
@@ -22,7 +23,7 @@ public class GrupoAlunos {
 	private int qtdAlunosAprovados() {
 		int cont = 0;
 		for (Aluno aprovados : alunos) {
-			if (aprovados.mediaNotas() > 6.0) {
+			if (aprovados.mediaDasNotas() >= MEDIA_APROVACAO) {
 				cont++;
 			}
 		}

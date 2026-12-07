@@ -26,7 +26,7 @@ public class Aluno {
 		return nome;
 	}
 
-	public double mediaNotas() {
+	public double mediaDasNotas() {
 		return (nota01 + nota02 + nota03 + nota04) / 4.0;
 	}
 
