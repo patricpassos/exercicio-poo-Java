@@ -47,7 +47,7 @@ public class ProgramCadastro {
 			Analise resultado = new Analise(listaCadastro);
 			
 			for (Cadastro c : resultado.getPessoas()) {
-				System.out.println(c);
+				System.out.println(c) ;
 			}
 			
 			System.out.println("\n--- RESUMO DA ANÁLISE ---");
