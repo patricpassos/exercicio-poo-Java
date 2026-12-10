@@ -88,6 +88,6 @@
 	<classpathentry kind="src" path="03-vetores-abaixo-da-media-10"/>
 	<classpathentry kind="src" path="03-vetores-aprovados-11"/>
 	<classpathentry kind="src" path="04-listas-agregacao-01"/>
-	<classpathentry kind="src" path="05-lista-classe-dominio-02"/>
+	<classpathentry kind="src" path="04-lista-classe-dominio-02"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
