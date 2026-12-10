@@ -47,14 +47,10 @@ public class ProgramCadastro {
 			Analise resultado = new Analise(listaCadastro);
 			
 			for (Cadastro c : resultado.getPessoas()) {
-				System.out.println(c) ;
+				System.out.println(c);
 			}
 			
-			System.out.println("\n--- RESUMO DA ANÁLISE ---");
-			System.out.printf("Menor altura: %.2f%n", resultado.menorAltura());
-			System.out.printf("Maior altura: %.2f%n", resultado.maiorAltura());
-			System.out.printf("Média de altura (F): %.2f%n", resultado.mediaDasAlturasFeminino());
-			System.out.printf("Quantidade de homens: %d%n", resultado.quantidadeDeHomens());
+			resumoAnalise(resultado);
 			
 			
 		} catch (IllegalArgumentException e) {
@@ -67,4 +63,12 @@ public class ProgramCadastro {
 
 	}
 
+	public static void resumoAnalise(Analise resultado) {
+		System.out.println("\n--- RESUMO DA ANÁLISE ---");
+		System.out.printf("Menor altura: %.2f%n", resultado.menorAltura());
+		System.out.printf("Maior altura: %.2f%n", resultado.maiorAltura());
+		System.out.printf("Média de altura (F): %.2f%n", resultado.mediaDasAlturasFeminino());
+		System.out.printf("Quantidade de homens: %d%n", resultado.quantidadeDeHomens());
+		
+	}
 }
