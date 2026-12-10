@@ -46,12 +46,31 @@ public class ProgramCadastro {
 			
 			Analise resultado = new Analise(listaCadastro);
 			
-			for (Cadastro c : resultado.getPessoas()) {
-				System.out.println(c);
-			}
+			resultado.getPessoas().stream().forEach(System.out::println);
 			
 			resumoAnalise(resultado);
 			
+			System.out.print("\nDigite o ID da pessoa para atualizar o peso: ");
+			int idBusca = sc.nextInt();
+			
+			Cadastro idEncontrado = null; //declaração de referência
+			for(Cadastro c : resultado.getPessoas()) {
+				if(idBusca == c.getId()) {
+					idEncontrado = c;
+					break;
+				}
+			}
+			
+			if(idEncontrado == null) {
+				System.out.println("Cadastro não encontrado para o ID: " + idBusca + ".");
+			} else {
+				System.out.print("Novo peso (kg): ");
+				double pesoAtual = sc.nextDouble();
+				idEncontrado.setPeso(pesoAtual);
+				System.out.println("Peso atualizado!");
+				System.out.println(idEncontrado);
+			}
+
 			
 		} catch (IllegalArgumentException e) {
 			System.err.println(e.getMessage());
