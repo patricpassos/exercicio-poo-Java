@@ -84,6 +84,6 @@
 	<classpathentry kind="src" path="03-vetores-aprovados-11"/>
 	<classpathentry kind="src" path="04-listas-agregacao-01"/>
 	<classpathentry kind="src" path="04-lista-classe-dominio-02"/>
-	<classpathentry kind="src" path="04-listas-numeros-pares"/>
+	<classpathentry kind="src" path="04-listas-numeros-pares-03"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
