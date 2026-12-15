@@ -84,5 +84,6 @@
 	<classpathentry kind="src" path="04-lista-classe-dominio-02"/>
 	<classpathentry kind="src" path="04-listas-numeros-pares-03"/>
 	<classpathentry kind="src" path="04-listas-experiencias-04"/>
+	<classpathentry kind="src" path="04-lista-soma-05"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
