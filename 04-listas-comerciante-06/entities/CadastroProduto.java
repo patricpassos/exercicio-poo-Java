@@ -6,8 +6,8 @@ public class CadastroProduto {
 
 	private Categoria categoria;
 	private String nome;
-	private Double precoCompra;
-	private Double precoVenda;
+	private double precoCompra;
+	private double precoVenda;
 
 	public CadastroProduto(String categoria, String nome, Double precoCompra, Double precoVenda) {
 		this.categoria = Categoria.validacaoCategoria(categoria);
@@ -16,8 +16,8 @@ public class CadastroProduto {
 		this.precoVenda = validadorPreco(precoVenda);
 	}
 	
-	public String getCategoria() {
-		return categoria.name().toLowerCase();
+	public Categoria getCategoria() {
+		return categoria;
 	}
 
 	public String getNome() {
@@ -28,16 +28,12 @@ public class CadastroProduto {
 		return precoCompra;
 	}
 
-	public void setPrecoCompra(Double precoCompra) {
-		this.precoCompra = precoCompra;
-	}
-
 	public Double getPrecoVenda() {
 		return precoVenda;
 	}
 
-	public void setPrecoVenda(Double precoVenda) {
-		this.precoVenda = precoVenda;
+	public Double porcentagemLucro() {
+		return (precoVenda - precoCompra) / precoCompra * 100.0;
 	}
 
 	private static String validadorNome(String nome) {

@@ -15,7 +15,7 @@ public enum Categoria {
 		}
 
 		return Arrays.stream(values())
-		             .filter(cat -> cat.name().equalsIgnoreCase(categoria.trim()))
+		             .filter(categ -> categ.name().equalsIgnoreCase(categoria.trim()))
 		             .findFirst()
 		             .orElseThrow(() -> new IllegalArgumentException("A categoria " + categoria + " não existe."));
 		
